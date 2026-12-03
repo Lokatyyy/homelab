@@ -42,3 +42,12 @@
 - WireGuard-Doku geschrieben: [WireGuard/README.md](WireGuard/README.md)
 - Repo überarbeitet: README aktualisiert, Beschreibung und Topics ergänzt.
 - **Gelernt:** Blocklisten gehören in die Adlists, nicht in die Allowlist. Dateinamen und Ordner sind bei GitHub groß-/kleinschreibungsabhängig.
+
+## 3. Dezember 2026
+
+- In letzter Zeit aufgrund vieler Klausuren wenig Zeit für TryHackMe gehabt.
+- Mache erstmal eine kurze Pause von TryHackMe, da ich nebenbei ein neues Projekt starten möchte. Mehr dazu später.
+- Alten Lenovo IdeaPad (AMD Athlon Silver 3050e, 4 GB RAM) wieder in Betrieb genommen.
+- Bootfähigen USB-Stick mit Rufus erstellt und Windows durch EndeavourOS mit i3 ersetzt.
+- System aktualisiert und erste Programme installiert: `fastfetch`, `btop`, `git`, `python`, `neovim`, `zsh` und `alacritty`.
+- **Nächster Schritt:** Linux-System konfigurieren, individualisieren und für das neue Projekt vorbereiten.
