@@ -51,3 +51,17 @@
 - Bootfähigen USB-Stick mit Rufus erstellt und Windows durch EndeavourOS mit i3 ersetzt.
 - System aktualisiert und erste Programme installiert: `fastfetch`, `btop`, `git`, `python`, `neovim`, `zsh` und `alacritty`.
 - **Nächster Schritt:** Linux-System konfigurieren, individualisieren und für das neue Projekt vorbereiten.
+
+## 4. Dezember 2026
+
+- ZRAM eingerichtet, um die 4 GB RAM effizienter zu nutzen.
+- Eigenes schwarz-burgunderrotes ASCII-Wallpaper erstellt und mit `feh` eingebunden.
+- i3-Konfigurationsdatei bearbeitet und eigene Tastenkombinationen eingerichtet.
+- Rofi als Programmstarter und grafische Fensterauswahl eingerichtet.
+- Erste Konfigurationsfehler selbstständig mithilfe von `grep` und `i3 -C` untersucht und behoben.
+- Dabei mehr über die Funktionsweise von Linux, Window-Managern und Konfigurationsdateien gelernt.
+- Erste Experimente mit animierten Wallpapern.
+
+**Offenes Problem:** Anmeldung am i3-Sperrbildschirm funktioniert momentan nicht.
+
+**Nächster Schritt:** Sperrbildschirm-Problem beheben, Statusleiste und Terminal individualisieren und das System weiter konfigurieren.
