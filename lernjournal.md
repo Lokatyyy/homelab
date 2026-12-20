@@ -65,3 +65,13 @@
 **Offenes Problem:** Anmeldung am i3-Sperrbildschirm funktioniert momentan nicht.
 
 **Nächster Schritt:** Sperrbildschirm-Problem beheben, Statusleiste und Terminal individualisieren und das System weiter konfigurieren.
+
+## 20. Dezember 2026
+**[STARBOY](STARBOY/README.md) – mein digitales Haustier für den Rucksack**
+
+- Die vorinstallierte Firmware des ESP32-S3 gesichert, das runde AMOLED getestet und meine gezeichneten Augen auf das Display gebracht.
+- Die Bewegungsachsen angepasst. Beim Kippen nach rechts haben die Augen anfangs nach unten geschaut. Als Nulllage habe ich die aufrechte Position gewählt, weil STARBOY später am Rucksack hängt.
+- Tippen, Streicheln, Hochheben und Schütteln ausprobiert. Beim längeren Streicheln kommen jetzt kleine Herzen dazu.
+- **Problem** – Schon ein Tipp neben die Augen hat die Streichelanimation ausgelöst. Im seriellen Monitor habe ich zwei erkannte Streichgesten, aber vier gestartete Animationen gesehen.
+- **Gelernt** – Es hilft, den Sensoreingang und die ausgelöste Reaktion getrennt zu zählen. So konnte ich den Fehler in der Zuordnung der Gesten finden.
+- **Nächster Schritt** – Das runde Einstellungsmenü im Browser testen und danach auf den ESP32 übertragen.

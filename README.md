@@ -16,6 +16,7 @@ Ich möchte in einigen Jahren Cybersecurity studieren. Hier baue ich Schritt fü
 | Raspberry Pi einrichten und absichern (SSH-Schlüssel, Firewall) | fertig | [pi-setup](lernjournal.md) |
 | Pi-hole (DNS-Werbeblocker) | fertig | [pihole](pihole/README.md) |
 | WireGuard-VPN (über IPv6, wegen DS-Lite) | fertig | [wireguard](WireGuard/README.md) |
+| STARBOY – digitales Haustier mit ESP32-S3 | in Arbeit | [STARBOY](STARBOY/README.md) |
 | Honeypot mit Cowrie | geplant | |
 | Eigene Python-Tools | geplant | |
 
@@ -27,6 +28,7 @@ Ich möchte in einigen Jahren Cybersecurity studieren. Hier baue ich Schritt fü
 ## Aufbau
 - `lernjournal.md`: mein Lernjournal
 - `pi-setup/`, `pihole/`, `wireguard/`: Dokumentation der Projekte
+- `STARBOY/` – mein digitales Haustier für den Rucksack
 
 ## Hinweis
 Alles hier ist in meinem eigenen Netz oder auf legalen Lernplattformen entstanden. Passwörter, Schlüssel, Tokens und Adressen sind bewusst nicht enthalten.
